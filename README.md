@@ -7,7 +7,7 @@
 ```
 
 ### Full-Stack Developer · PERN Stack · AI/RAG Builder
-**Final-year Software Engineering student @ HUTECH** · GPA 3.30/4.0 · 🏆 Faculty Outstanding Student Award 2025
+**Final-year Software Engineering student @ HUTECH** · GPA 3.33/4.0 · 🏆 Faculty Outstanding Student Award 2025
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ntnhan19.github.io/Portfolio_ntngochan/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nguyentranngochan)
@@ -26,7 +26,7 @@ developer = {
     "role":     "Backend/FullStack Developer Intern",
     "location": "Ho Chi Minh City, Vietnam",
     "edu":      "HUTECH University — B.Sc. Software Engineering (2022–2026)",
-    "gpa":      "3.30 / 4.0  🏆 Faculty Outstanding Student Award 2025",
+    "gpa":      "3.33 / 4.0  🏆 Faculty Outstanding Student Award 2025",
     "stack":    ["React", "Node.js", "Express", "PostgreSQL", "Python"],
     "ai":       ["LangChain", "RAG Pipeline", "Pinecone", "Google Gemini"],
     "focus":    "Backend · Automation · Real-time Systems · AI-powered Apps",
